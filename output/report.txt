@@ -1,0 +1,20 @@
+--- REPORTE DE MIGRACIÓN FINANCIERA ---
+
+Registros procesados: 1842
+
+1. TRANSACCIONES CON DESCUADRE (TOP 10):
+ transaction_id  debit_amount  credit_amount
+              5         150.0          100.0
+
+2. RESUMEN DE SALDOS POR CUENTA:
+account_name
+Accounts Receivable        502200.0
+Cash                       331410.0
+Rent Expense               318320.0
+Utilities Expense          239498.0
+Office Supplies Expense    231932.5
+Prepaid Expenses          -231867.5
+Utilities Payable         -239678.0
+Accrued Rent              -318155.0
+Accounts Payable          -331240.0
+Sales Revenue             -502370.0
